@@ -1,0 +1,1 @@
+The deploy didn't fail, it achieved eventual consistency with the floor. The database is fine. Please stop paging it.
